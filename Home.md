@@ -125,7 +125,7 @@ Esta WIKI está diseñada para **principiantes completas** que quieren aprender 
 
 ## 🚀 ¿Cómo usar esta WIKI?
 
-### Para Principiantes Absolutas
+### Para Principiantes Absolutos
 
 1. **Lee en orden:** Empieza por HTML (01), luego CSS (02), luego JavaScript (03)
 2. **Practica cada ejemplo:** No solo leas, escribe el código tú misma
