@@ -1,6 +1,6 @@
 # 🏠 Bienvenida a la WIKI del Proyecto reCAPTCHA
 
-¡Hola! 👋 Bienvenida a esta guía de aprendizaje completa sobre desarrollo web.
+¡Hola! 👋 Bienvenido/a a esta guía de aprendizaje completa sobre desarrollo web.
 
 ## 🎯 ¿Qué encontrarás aquí?
 
