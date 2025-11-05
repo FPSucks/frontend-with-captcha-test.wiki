@@ -9,7 +9,7 @@ Busca términos alfabéticamente. Cada término incluye:
 
 ---
 
-## A
+## API
 
 ### 🔤 API (Application Programming Interface)
 
